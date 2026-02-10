@@ -1,0 +1,780 @@
+{
+  "categories": [
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "slug": "electronics",
+      "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=800",
+      "productCount": 8
+    },
+    {
+      "id": "home-kitchen",
+      "name": "Home & Kitchen",
+      "slug": "home-kitchen",
+      "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800",
+      "productCount": 6
+    },
+    {
+      "id": "sports",
+      "name": "Sports & Outdoors",
+      "slug": "sports",
+      "image": "https://images.unsplash.com/photo-1461896836934- voices-of-the-deep?w=800",
+      "productCount": 5
+    },
+    {
+      "id": "fashion",
+      "name": "Fashion",
+      "slug": "fashion",
+      "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=800",
+      "productCount": 5
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-001",
+      "name": "Wireless Bluetooth Headphones Pro",
+      "slug": "wireless-bluetooth-headphones-pro",
+      "description": "Premium wireless headphones with active noise cancellation and 30-hour battery life.",
+      "longDescription": "Experience crystal-clear audio with our premium wireless headphones featuring advanced active noise cancellation technology. The 40mm custom drivers deliver rich, detailed sound across all frequencies. With up to 30 hours of playback time and quick charge capability, your music never stops.",
+      "price": 149.99,
+      "compareAtPrice": 199.99,
+      "category": "Electronics",
+      "subcategory": "Audio",
+      "brand": "SoundMax",
+      "sku": "SMB-HP001",
+      "inStock": true,
+      "stockQuantity": 50,
+      "featured": true,
+      "rating": 4.5,
+      "reviewCount": 234,
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400",
+      "specifications": {
+        "Driver Size": "40mm",
+        "Frequency Response": "20Hz - 20kHz",
+        "Battery Life": "30 hours",
+        "Charging Time": "2 hours",
+        "Connectivity": "Bluetooth 5.2",
+        "Weight": "250g"
+      },
+      "tags": ["wireless", "bluetooth", "noise-cancellation", "premium"]
+    },
+    {
+      "id": "prod-002",
+      "name": "Smart Watch Ultra",
+      "slug": "smart-watch-ultra",
+      "description": "Advanced smartwatch with health monitoring, GPS, and 7-day battery life.",
+      "longDescription": "Stay connected and healthy with the Smart Watch Ultra. Features include heart rate monitoring, blood oxygen tracking, sleep analysis, and built-in GPS for accurate workout tracking. The always-on AMOLED display ensures you never miss important notifications.",
+      "price": 299.99,
+      "compareAtPrice": null,
+      "category": "Electronics",
+      "subcategory": "Wearables",
+      "brand": "TechTime",
+      "sku": "TT-SW001",
+      "inStock": true,
+      "stockQuantity": 35,
+      "featured": true,
+      "rating": 4.7,
+      "reviewCount": 189,
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800",
+        "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
+      "specifications": {
+        "Display": "1.4\" AMOLED",
+        "Battery Life": "7 days",
+        "Water Resistance": "50m",
+        "Sensors": "Heart rate, SpO2, GPS",
+        "Compatibility": "iOS & Android",
+        "Storage": "8GB"
+      },
+      "tags": ["smartwatch", "fitness", "health", "gps"]
+    },
+    {
+      "id": "prod-003",
+      "name": "Portable Power Bank 20000mAh",
+      "slug": "portable-power-bank-20000mah",
+      "description": "High-capacity portable charger with fast charging support for all devices.",
+      "longDescription": "Never run out of power with our 20000mAh portable power bank. Features dual USB-A ports and one USB-C port with Power Delivery support. Charge up to 3 devices simultaneously. The LED indicator shows remaining battery level.",
+      "price": 49.99,
+      "compareAtPrice": 69.99,
+      "category": "Electronics",
+      "subcategory": "Accessories",
+      "brand": "PowerMax",
+      "sku": "PM-PB001",
+      "inStock": true,
+      "stockQuantity": 100,
+      "featured": false,
+      "rating": 4.3,
+      "reviewCount": 456,
+      "images": [
+        "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=400",
+      "specifications": {
+        "Capacity": "20000mAh",
+        "Output": "18W PD",
+        "Inputs": "USB-C",
+        "Outputs": "2x USB-A, 1x USB-C",
+        "Weight": "350g",
+        "Dimensions": "140 x 70 x 25mm"
+      },
+      "tags": ["powerbank", "charger", "portable", "travel"]
+    },
+    {
+      "id": "prod-004",
+      "name": "Wireless Gaming Mouse RGB",
+      "slug": "wireless-gaming-mouse-rgb",
+      "description": "High-precision wireless gaming mouse with customizable RGB lighting.",
+      "longDescription": "Dominate your games with this professional-grade wireless gaming mouse. Features a 16000 DPI optical sensor, ultra-low latency connection, and 6 programmable buttons. The customizable RGB lighting with 16.8 million colors lets you personalize your setup.",
+      "price": 79.99,
+      "compareAtPrice": null,
+      "category": "Electronics",
+      "subcategory": "Gaming",
+      "brand": "GameGear",
+      "sku": "GG-GM001",
+      "inStock": true,
+      "stockQuantity": 75,
+      "featured": true,
+      "rating": 4.6,
+      "reviewCount": 312,
+      "images": [
+        "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400",
+      "specifications": {
+        "DPI": "16000",
+        "Polling Rate": "1000Hz",
+        "Battery Life": "50 hours",
+        "Buttons": "6 programmable",
+        "Weight": "95g",
+        "Connection": "2.4GHz Wireless"
+      },
+      "tags": ["gaming", "mouse", "wireless", "rgb"]
+    },
+    {
+      "id": "prod-005",
+      "name": "4K Ultra HD Action Camera",
+      "slug": "4k-ultra-hd-action-camera",
+      "description": "Waterproof 4K action camera with image stabilization and WiFi.",
+      "longDescription": "Capture every adventure in stunning 4K resolution. This compact action camera features built-in image stabilization for smooth footage, WiFi connectivity for easy sharing, and is waterproof up to 30 meters with the included case.",
+      "price": 199.99,
+      "compareAtPrice": 249.99,
+      "category": "Electronics",
+      "subcategory": "Cameras",
+      "brand": "ActionCam",
+      "sku": "AC-4K001",
+      "inStock": true,
+      "stockQuantity": 40,
+      "featured": true,
+      "rating": 4.4,
+      "reviewCount": 178,
+      "images": [
+        "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400",
+      "specifications": {
+        "Resolution": "4K @ 30fps",
+        "Waterproof": "30m (with case)",
+        "Stabilization": "Electronic",
+        "Display": "2\" LCD",
+        "Battery": "1050mAh",
+        "Connectivity": "WiFi, HDMI"
+      },
+      "tags": ["camera", "action", "4k", "waterproof"]
+    },
+    {
+      "id": "prod-006",
+      "name": "Mechanical Keyboard RGB",
+      "slug": "mechanical-keyboard-rgb",
+      "description": "Premium mechanical keyboard with hot-swappable switches and RGB lighting.",
+      "longDescription": "Type with comfort and style on this premium mechanical keyboard. Features hot-swappable switches, allowing you to change switches without soldering. The per-key RGB lighting with 16.8 million colors creates stunning effects.",
+      "price": 129.99,
+      "compareAtPrice": null,
+      "category": "Electronics",
+      "subcategory": "Accessories",
+      "brand": "KeyMaster",
+      "sku": "KM-MK001",
+      "inStock": true,
+      "stockQuantity": 60,
+      "featured": false,
+      "rating": 4.7,
+      "reviewCount": 267,
+      "images": [
+        "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=400",
+      "specifications": {
+        "Switches": "Hot-swappable Brown",
+        "Layout": "104-key Full",
+        "Lighting": "Per-key RGB",
+        "Connection": "USB-C",
+        "Material": "Aluminum frame",
+        "Cable": "1.8m braided"
+      },
+      "tags": ["keyboard", "mechanical", "rgb", "gaming"]
+    },
+    {
+      "id": "prod-007",
+      "name": "Wireless Earbuds Pro",
+      "slug": "wireless-earbuds-pro",
+      "description": "True wireless earbuds with active noise cancellation and spatial audio.",
+      "longDescription": "Experience immersive sound with our flagship wireless earbuds. Features adaptive active noise cancellation, spatial audio with dynamic head tracking, and transparency mode. IPX4 water resistance protects against sweat and light rain.",
+      "price": 249.99,
+      "compareAtPrice": 299.99,
+      "category": "Electronics",
+      "subcategory": "Audio",
+      "brand": "SoundMax",
+      "sku": "SMB-EP001",
+      "inStock": true,
+      "stockQuantity": 45,
+      "featured": true,
+      "rating": 4.8,
+      "reviewCount": 423,
+      "images": [
+        "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400",
+      "specifications": {
+        "Driver": "11mm custom",
+        "ANC": "Adaptive",
+        "Battery": "6h (ANC on)",
+        "Case": "24h additional",
+        "Water Resistance": "IPX4",
+        "Codecs": "AAC, SBC"
+      },
+      "tags": ["earbuds", "wireless", "noise-cancellation", "premium"]
+    },
+    {
+      "id": "prod-008",
+      "name": "Smart Home Hub",
+      "slug": "smart-home-hub",
+      "description": "Central hub for all your smart home devices with voice control.",
+      "longDescription": "Control your entire smart home from one central hub. Compatible with thousands of smart devices including lights, locks, thermostats, and cameras. Features built-in voice assistant, Zigbee and Z-Wave support.",
+      "price": 179.99,
+      "compareAtPrice": null,
+      "category": "Electronics",
+      "subcategory": "Smart Home",
+      "brand": "HomeSmart",
+      "sku": "HS-HUB001",
+      "inStock": true,
+      "stockQuantity": 30,
+      "featured": false,
+      "rating": 4.2,
+      "reviewCount": 156,
+      "images": [
+        "https://images.unsplash.com/photo-1558089687-f282ffcbc126?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1558089687-f282ffcbc126?w=400",
+      "specifications": {
+        "Display": "5\" Touchscreen",
+        "Voice": "Built-in assistant",
+        "Protocols": "Zigbee, Z-Wave, WiFi",
+        "Compatibility": "Works with thousands of devices",
+        "Audio": "Built-in speaker",
+        "Power": "AC Adapter"
+      },
+      "tags": ["smarthome", "hub", "voice-control", "automation"]
+    },
+    {
+      "id": "prod-009",
+      "name": "Professional Air Fryer 5.8QT",
+      "slug": "professional-air-fryer-58qt",
+      "description": "Digital air fryer with 8 cooking presets and large capacity.",
+      "longDescription": "Cook healthier meals with up to 85% less oil using this professional air fryer. The 5.8QT capacity is perfect for families. Features 8 one-touch cooking presets, digital temperature control up to 400°F, and a 60-minute timer.",
+      "price": 99.99,
+      "compareAtPrice": 129.99,
+      "category": "Home & Kitchen",
+      "subcategory": "Appliances",
+      "brand": "ChefPro",
+      "sku": "CP-AF001",
+      "inStock": true,
+      "stockQuantity": 55,
+      "featured": true,
+      "rating": 4.5,
+      "reviewCount": 678,
+      "images": [
+        "https://images.unsplash.com/photo-1626139576127-55d93b729c74?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1626139576127-55d93b729c74?w=400",
+      "specifications": {
+        "Capacity": "5.8 QT",
+        "Power": "1700W",
+        "Temperature": "180F - 400F",
+        "Timer": "60 minutes",
+        "Presets": "8 cooking functions",
+        "Basket": "Non-stick, dishwasher safe"
+      },
+      "tags": ["airfryer", "healthy", "cooking", "kitchen"]
+    },
+    {
+      "id": "prod-010",
+      "name": "Stainless Steel Cookware Set 10-Piece",
+      "slug": "stainless-steel-cookware-set-10-piece",
+      "description": "Professional-grade stainless steel cookware set with impact-bonded base.",
+      "longDescription": "Upgrade your kitchen with this complete 10-piece cookware set. Made from high-quality 18/10 stainless steel with an aluminum core for even heat distribution. The impact-bonded base works on all cooktops including induction.",
+      "price": 189.99,
+      "compareAtPrice": null,
+      "category": "Home & Kitchen",
+      "subcategory": "Cookware",
+      "brand": "KitchenCraft",
+      "sku": "KC-CS001",
+      "inStock": true,
+      "stockQuantity": 25,
+      "featured": false,
+      "rating": 4.6,
+      "reviewCount": 234,
+      "images": [
+        "https://images.unsplash.com/photo-1584992236310-6eddd3f4a94c?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1584992236310-6eddd3f4a94c?w=400",
+      "specifications": {
+        "Material": "18/10 Stainless Steel",
+        "Pieces": "10",
+        "Induction Safe": "Yes",
+        "Oven Safe": "Up to 500F",
+        "Dishwasher Safe": "Yes",
+        "Set Includes": "Fry pans, saucepans, stockpot, lids"
+      },
+      "tags": ["cookware", "stainless-steel", "professional", "kitchen"]
+    },
+    {
+      "id": "prod-011",
+      "name": "Automatic Coffee Maker Programmable",
+      "slug": "automatic-coffee-maker-programmable",
+      "description": "12-cup programmable coffee maker with thermal carafe.",
+      "longDescription": "Wake up to fresh coffee with this programmable coffee maker. Features a 12-cup capacity thermal carafe that keeps coffee hot for hours. Programmable timer, auto shut-off, and brew strength selector.",
+      "price": 79.99,
+      "compareAtPrice": 99.99,
+      "category": "Home & Kitchen",
+      "subcategory": "Appliances",
+      "brand": "BrewMaster",
+      "sku": "BM-CM001",
+      "inStock": true,
+      "stockQuantity": 70,
+      "featured": false,
+      "rating": 4.4,
+      "reviewCount": 567,
+      "images": [
+        "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400",
+      "specifications": {
+        "Capacity": "12 cups",
+        "Carafe": "Thermal stainless steel",
+        "Programmable": "24-hour timer",
+        "Auto Shut-off": "2 hours",
+        "Brew Strength": "Regular/Bold",
+        "Filter": "Permanent gold-tone filter"
+      },
+      "tags": ["coffee", "maker", "kitchen", "appliance"]
+    },
+    {
+      "id": "prod-012",
+      "name": "High-Speed Blender Pro",
+      "slug": "high-speed-blender-pro",
+      "description": "Professional grade blender with 1800W motor and 6 preset programs.",
+      "longDescription": "Blend, pulse, and crush with this powerful professional blender. The 1800W motor and aerospace-grade blade can handle anything from smoothies to frozen drinks. 6 preset programs make it easy to achieve perfect results.",
+      "price": 149.99,
+      "compareAtPrice": 199.99,
+      "category": "Home & Kitchen",
+      "subcategory": "Appliances",
+      "brand": "BlendTech",
+      "sku": "BT-BP001",
+      "inStock": true,
+      "stockQuantity": 40,
+      "featured": true,
+      "rating": 4.7,
+      "reviewCount": 345,
+      "images": [
+        "https://images.unsplash.com/photo-1570222094114-28a9d88a27e6?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1570222094114-28a9d88a27e6?w=400",
+      "specifications": {
+        "Power": "1800W",
+        "Capacity": "64 oz",
+        "Speed": "Variable to 30,000 RPM",
+        "Presets": "6 programs",
+        "Blade": "Aerospace-grade stainless steel",
+        "Warranty": "10 years"
+      },
+      "tags": ["blender", "kitchen", "smoothie", "professional"]
+    },
+    {
+      "id": "prod-013",
+      "name": "Ceramic Knife Set 6-Piece",
+      "slug": "ceramic-knife-set-6-piece",
+      "description": "Ultra-sharp ceramic knife set with ergonomic handles and case.",
+      "longDescription": "Experience precision cutting with our premium ceramic knife set. The ultra-sharp blades stay sharp up to 10x longer than steel. Lightweight and comfortable to use. Includes 6 knives of different sizes plus an elegant storage case.",
+      "price": 59.99,
+      "compareAtPrice": null,
+      "category": "Home & Kitchen",
+      "subcategory": "Cutlery",
+      "brand": "SharpEdge",
+      "sku": "SE-CK001",
+      "inStock": true,
+      "stockQuantity": 85,
+      "featured": false,
+      "rating": 4.3,
+      "reviewCount": 234,
+      "images": [
+        "https://images.unsplash.com/photo-1593618998160-e34014e67546?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1593618998160-e34014e67546?w=400",
+      "specifications": {
+        "Material": "Zirconia ceramic",
+        "Pieces": "6 knives + case",
+        "Hardness": "8.5 on Mohs scale",
+        "Handle": "Ergonomic non-slip",
+        "Blade Colors": "Black",
+        "Care": "Hand wash recommended"
+      },
+      "tags": ["knives", "ceramic", "kitchen", "cutlery"]
+    },
+    {
+      "id": "prod-014",
+      "name": "Food Storage Container Set 20-Piece",
+      "slug": "food-storage-container-set-20-piece",
+      "description": "Airtight food storage containers with snap-lock lids.",
+      "longDescription": "Keep your food fresh longer with this complete 20-piece food storage set. Features airtight snap-lock lids that create a secure seal. Made from BPA-free, food-safe plastic. Microwave, dishwasher, and freezer safe.",
+      "price": 34.99,
+      "compareAtPrice": 44.99,
+      "category": "Home & Kitchen",
+      "subcategory": "Storage",
+      "brand": "StoreRight",
+      "sku": "SR-FS001",
+      "inStock": true,
+      "stockQuantity": 120,
+      "featured": false,
+      "rating": 4.4,
+      "reviewCount": 892,
+      "images": [
+        "https://images.unsplash.com/photo-1556909114-44e3e70034e2?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1556909114-44e3e70034e2?w=400",
+      "specifications": {
+        "Pieces": "20 containers + lids",
+        "Sizes": "0.5L to 2L",
+        "Material": "BPA-free plastic",
+        "Seal": "Airtight snap-lock",
+        "Safe For": "Microwave, dishwasher, freezer",
+        "Colors": "Clear with blue accents"
+      },
+      "tags": ["storage", "containers", "kitchen", "food"]
+    },
+    {
+      "id": "prod-015",
+      "name": "Yoga Mat Premium Non-Slip",
+      "slug": "yoga-mat-premium-non-slip",
+      "description": "Extra thick yoga mat with superior grip and alignment lines.",
+      "longDescription": "Enhance your practice with this premium yoga mat. The 6mm thickness provides excellent cushioning for joints while maintaining stability. The non-slip surface provides superior grip even during sweaty sessions.",
+      "price": 39.99,
+      "compareAtPrice": null,
+      "category": "Sports",
+      "subcategory": "Yoga",
+      "brand": "ZenFit",
+      "sku": "ZF-YM001",
+      "inStock": true,
+      "stockQuantity": 95,
+      "featured": false,
+      "rating": 4.5,
+      "reviewCount": 456,
+      "images": [
+        "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=400",
+      "specifications": {
+        "Thickness": "6mm",
+        "Size": "72\" x 24\"",
+        "Material": "TPE eco-friendly",
+        "Texture": "Non-slip double-sided",
+        "Alignment": "Built-in guide lines",
+        "Weight": "2.5 lbs"
+      },
+      "tags": ["yoga", "mat", "fitness", "exercise"]
+    },
+    {
+      "id": "prod-016",
+      "name": "Resistance Bands Set",
+      "slug": "resistance-bands-set",
+      "description": "Complete resistance bands set with 5 levels of resistance.",
+      "longDescription": "Take your workout anywhere with this complete resistance bands set. Includes 5 bands with different resistance levels from light to extra heavy. Perfect for strength training, physical therapy, and stretching exercises.",
+      "price": 24.99,
+      "compareAtPrice": 34.99,
+      "category": "Sports",
+      "subcategory": "Fitness",
+      "brand": "FitPower",
+      "sku": "FP-RB001",
+      "inStock": true,
+      "stockQuantity": 150,
+      "featured": false,
+      "rating": 4.4,
+      "reviewCount": 678,
+      "images": [
+        "https://images.unsplash.com/photo-1598289431512-b97b0917affc?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1598289431512-b97b0917affc?w=400",
+      "specifications": {
+        "Bands": "5 resistance levels",
+        "Resistance": "5-50 lbs per band",
+        "Material": "Natural latex",
+        "Carrying": "Lightweight and portable",
+        "Includes": "Carry bag and workout guide",
+        "Length": "41 inches"
+      },
+      "tags": ["fitness", "resistance", "workout", "portable"]
+    },
+    {
+      "id": "prod-017",
+      "name": "Running Shoes Performance",
+      "slug": "running-shoes-performance",
+      "description": "Lightweight running shoes with responsive cushioning.",
+      "longDescription": "Run further and faster with our performance running shoes. Features responsive foam cushioning, breathable mesh upper, and durable rubber outsole for excellent traction. Designed for neutral runners.",
+      "price": 129.99,
+      "compareAtPrice": 159.99,
+      "category": "Sports",
+      "subcategory": "Footwear",
+      "brand": "SpeedRun",
+      "sku": "SR-RN001",
+      "inStock": true,
+      "stockQuantity": 65,
+      "featured": true,
+      "rating": 4.6,
+      "reviewCount": 345,
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+      "specifications": {
+        "Weight": "8.5 oz",
+        "Drop": "8mm",
+        "Cushioning": "Responsive foam",
+        "Upper": "Breathable mesh",
+        "Outsole": "Durable rubber",
+        "Sizes": "US 6-12"
+      },
+      "tags": ["running", "shoes", "fitness", "athletic"]
+    },
+    {
+      "id": "prod-018",
+      "name": "Adjustable Dumbbell Set",
+      "slug": "adjustable-dumbbell-set",
+      "description": "Space-saving adjustable dumbbells from 5-50 lbs.",
+      "longDescription": "Build strength at home with these adjustable dumbbells. Quick-change weight system allows you to go from 5 to 50 lbs in seconds. Saves space while providing a full strength training workout.",
+      "price": 399.99,
+      "compareAtPrice": 499.99,
+      "category": "Sports",
+      "subcategory": "Weight Training",
+      "brand": "IronGrip",
+      "sku": "IG-AD001",
+      "inStock": true,
+      "stockQuantity": 20,
+      "featured": true,
+      "rating": 4.7,
+      "reviewCount": 234,
+      "images": [
+        "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=400",
+      "specifications": {
+        "Weight Range": "5-50 lbs per dumbbell",
+        "Increments": "5 lbs",
+        "Total Weight": "100 lbs (pair)",
+        "Material": "Steel and plastic",
+        "Sold As": "Pair",
+        "Warranty": "2 years"
+      },
+      "tags": ["weights", "dumbbells", "strength", "home gym"]
+    },
+    {
+      "id": "prod-019",
+      "name": "Waterproof Fitness Tracker",
+      "slug": "waterproof-fitness-tracker",
+      "description": "Waterproof fitness tracker with heart rate monitor and GPS.",
+      "longDescription": "Track every workout with this waterproof fitness tracker. Features continuous heart rate monitoring, built-in GPS, and 50m water resistance. Compatible with iOS and Android.",
+      "price": 149.99,
+      "compareAtPrice": 199.99,
+      "category": "Sports",
+      "subcategory": "Wearables",
+      "brand": "FitPulse",
+      "sku": "FP-FT001",
+      "inStock": true,
+      "stockQuantity": 55,
+      "featured": false,
+      "rating": 4.4,
+      "reviewCount": 567,
+      "images": [
+        "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=400",
+      "specifications": {
+        "Water Resistance": "50m",
+        "Battery Life": "7 days",
+        "Display": "AMOLED",
+        "Sensors": "Heart rate, GPS, SpO2",
+        "Notifications": "Call and app alerts",
+        "Compatibility": "iOS & Android"
+      },
+      "tags": ["fitness", "tracker", "gps", "heart rate"]
+    },
+    {
+      "id": "prod-020",
+      "name": "Men's Classic Fit T-Shirt",
+      "slug": "mens-classic-fit-t-shirt",
+      "description": "Soft cotton t-shirt with classic fit.",
+      "longDescription": "Stay comfortable all day in this classic fit t-shirt. Made from 100% premium cotton for softness and breathability. Pre-shrunk fabric maintains shape wash after wash.",
+      "price": 24.99,
+      "compareAtPrice": null,
+      "category": "Fashion",
+      "subcategory": "Men's Clothing",
+      "brand": "StyleBasic",
+      "sku": "SB-TS001",
+      "inStock": true,
+      "stockQuantity": 200,
+      "featured": false,
+      "rating": 4.3,
+      "reviewCount": 456,
+      "images": [
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+      "specifications": {
+        "Material": "100% Cotton",
+        "Fit": "Classic",
+        "Neck": "Crew",
+        "Sleeve": "Short",
+        "Sizes": "S-3XL",
+        "Care": "Machine washable"
+      },
+      "tags": ["t-shirt", "cotton", "casual", "men"]
+    },
+    {
+      "id": "prod-021",
+      "name": "Women's Slim Fit Jeans",
+      "slug": "womens-slim-fit-jeans",
+      "description": "Flattering slim fit jeans with stretch comfort.",
+      "longDescription": "Look great and feel comfortable in these slim fit jeans. Made from premium denim with just-right stretch for a flattering fit that moves with you. Five-pocket styling with classic appeal.",
+      "price": 59.99,
+      "compareAtPrice": 79.99,
+      "category": "Fashion",
+      "subcategory": "Women's Clothing",
+      "brand": "DenimStyle",
+      "sku": "DS-WJ001",
+      "inStock": true,
+      "stockQuantity": 85,
+      "featured": false,
+      "rating": 4.5,
+      "reviewCount": 678,
+      "images": [
+        "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400",
+      "specifications": {
+        "Material": "98% Cotton, 2% Elastane",
+        "Fit": "Slim",
+        "Rise": "Mid",
+        "Length": "Regular",
+        "Sizes": "0-14",
+        "Care": "Machine wash cold"
+      },
+      "tags": ["jeans", "denim", "women", "casual"]
+    },
+    {
+      "id": "prod-022",
+      "name": "Leather Wallet RFID",
+      "slug": "leather-wallet-rfid",
+      "description": "Slim leather wallet with RFID protection.",
+      "longDescription": "Keep your cards secure with this slim leather wallet. Features RFID blocking technology to protect your cards from unauthorized scanning. Premium leather construction with multiple card slots.",
+      "price": 44.99,
+      "compareAtPrice": 59.99,
+      "category": "Fashion",
+      "subcategory": "Accessories",
+      "brand": "LeatherCraft",
+      "sku": "LC-WL001",
+      "inStock": true,
+      "stockQuantity": 90,
+      "featured": false,
+      "rating": 4.6,
+      "reviewCount": 345,
+      "images": [
+        "https://images.unsplash.com/photo-1627123424574-724758594e93?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400",
+      "specifications": {
+        "Material": "Genuine Leather",
+        "Protection": "RFID Blocking",
+        "Card Slots": "6-8",
+        "Bill Compartment": "Yes",
+        "Color": "Brown/Black",
+        "Dimensions": "4.25\" x 3\" x 0.5\""
+      },
+      "tags": ["wallet", "leather", "rfid", "accessories"]
+    },
+    {
+      "id": "prod-023",
+      "name": "Men's Canvas Sneakers",
+      "slug": "mens-canvas-sneakers",
+      "description": "Classic canvas sneakers with vulcanized sole.",
+      "longDescription": "Step out in timeless style with these classic canvas sneakers. Features durable canvas upper and vulcanized rubber sole for excellent grip. Perfect for everyday wear.",
+      "price": 49.99,
+      "compareAtPrice": null,
+      "category": "Fashion",
+      "subcategory": "Footwear",
+      "brand": "StreetStyle",
+      "sku": "SS-MS001",
+      "inStock": true,
+      "stockQuantity": 70,
+      "featured": false,
+      "rating": 4.4,
+      "reviewCount": 234,
+      "images": [
+        "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=400",
+      "specifications": {
+        "Upper": "Canvas",
+        "Sole": "Vulcanized rubber",
+        "Lacing": "Classic lace-up",
+        "Sizes": "US 7-13",
+        "Colors": "Multiple",
+        "Care": "Wipe clean"
+      },
+      "tags": ["sneakers", "canvas", "casual", "men"]
+    },
+    {
+      "id": "prod-024",
+      "name": "Women's Crossbody Bag",
+      "slug": "womens-crossbody-bag",
+      "description": "Stylish crossbody bag with adjustable strap.",
+      "longDescription": "Carry your essentials in style with this crossbody bag. Features adjustable strap for customizable length, multiple pockets for organization, and premium hardware details.",
+      "price": 69.99,
+      "compareAtPrice": 89.99,
+      "category": "Fashion",
+      "subcategory": "Bags",
+      "brand": "Urban Chic",
+      "sku": "UC-CB001",
+      "inStock": true,
+      "stockQuantity": 45,
+      "featured": true,
+      "rating": 4.5,
+      "reviewCount": 189,
+      "images": [
+        "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400",
+      "specifications": {
+        "Material": "Faux leather",
+        "Strap": "Adjustable crossbody",
+        "Closure": "Zipper",
+        "Interior": "Multiple pockets",
+        "Exterior": "Front pocket",
+        "Dimensions": "10\" x 8\" x 3\""
+      },
+      "tags": ["crossbody", "bag", "women", "accessories"]
+    }
+  ]
+}
